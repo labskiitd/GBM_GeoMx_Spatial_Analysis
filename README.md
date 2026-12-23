@@ -120,7 +120,7 @@ Steps 1-7 use R 4.3.3. Step 8 uses R 4.6.1, because BulkSignalR 1.5.0 needs R â‰
 
 | Lab | Institute |
 |---|---|
-| [SK Lab (Saran Kumar Lab)](https://sites.google.com/view/sklab) | Kusuma School of Biological Sciences, IIT Delhi |
+| [SK Lab (Saran Kumar Lab)](sklab.iitd.ac.in) | Kusuma School of Biological Sciences, IIT Delhi |
 | [Computational Genomics & Transcriptomics (CG&T) Lab](https://people.iith.ac.in/rahulk/) | Department of Biotechnology, IIT Hyderabad |
 
 ## Citation
