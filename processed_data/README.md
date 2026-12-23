@@ -14,7 +14,7 @@
 
 We are happy to share the data for academic research.
 
-1. Email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with the subject "GBM GeoMx data request".
+1. Email the data access contact, Dr Saran Kumar(ksaran@iitd.ac.in ), with the subject "GBM GeoMx data request".
 2. In the email, please give your name, position and institution, and a short description of how you plan to use the data.
 3. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. We may ask for a copy of your ethics approval.
 4. Once the request is approved, the data access contact will send you the data.
