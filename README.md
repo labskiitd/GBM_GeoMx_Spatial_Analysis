@@ -91,7 +91,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 ## Data access
 
-**Paper:** Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling and a hypoxic lipid-associated macrophage niche
+**Paper:** Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling
 
 **Paper DOI:** the link will be given after publication.
 
