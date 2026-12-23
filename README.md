@@ -97,7 +97,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 🔒 **The data are available on request.** Because the data come from patient tissue, the processed gene expression data are shared by the data access contact.
 
-**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, the data access contact will send you the data. The steps are on the [data page](processed_data/README.md#how-to-request-access).
+**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Dr Saran Kumar(ksaran@iitd.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, the data access contact will send you the data. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 
 ## Packages
 
