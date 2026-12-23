@@ -1,4 +1,4 @@
-# Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling and a hypoxic lipid-associated macrophage niche
+# Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling
 
 [![R](https://img.shields.io/badge/R-4.3.3-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![BulkSignalR](https://img.shields.io/badge/BulkSignalR-R%204.6.1-276DC3?logo=r&logoColor=white)](https://bioconductor.org/packages/BulkSignalR/)
